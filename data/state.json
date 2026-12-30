@@ -1,12 +1,12 @@
 {
-  "next_user_id": 238828,
+  "next_user_id": 238840,
   "consecutive_misses": 10,
-  "total_attempted": 255018,
-  "total_saved_rows": 237818,
-  "last_success_user_id": 238817,
-  "last_success_address": "0x16Ad42E058bA4b0Bf3F40F33d274bAa294e0B716",
-  "last_run_started_at": "2026-12-30T06:54:42Z",
-  "last_run_finished_at": "2026-12-30T06:54:45Z",
+  "total_attempted": 255040,
+  "total_saved_rows": 237830,
+  "last_success_user_id": 238829,
+  "last_success_address": "0x00356F8b54CB0e0F660E7C7f83472f55F124f003",
+  "last_run_started_at": "2026-12-30T14:45:28Z",
+  "last_run_finished_at": "2026-12-30T14:45:34Z",
   "last_stop_reason": "max_consecutive_misses_reached",
   "last_error": null
 }
